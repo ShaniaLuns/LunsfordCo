@@ -35,6 +35,10 @@
 .project-impact strong{display:block;font:500 1.8rem/1.2 var(--serif);color:var(--ink)}
 .project-impact span{display:block;margin-top:4px;color:var(--muted);font-size:.65rem;letter-spacing:.09em;text-transform:uppercase}
 .tiu-image{max-width:760px}
+.storming-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.storming-gallery figure{margin:0;min-width:0;background:#f3efeb;padding:8px}
+.storming-gallery img{display:block;width:100%;height:clamp(260px,34vw,520px);object-fit:contain}
+.storming-gallery figcaption{padding:12px 3px 2px;color:var(--muted);font-size:.7rem;letter-spacing:.035em}
 
 .garbage-day-featured{margin:0;background:#f3efeb;padding:10px;max-width:900px}
 .garbage-day-featured img{display:block;width:100%;height:auto;max-height:900px;object-fit:contain}
@@ -47,7 +51,7 @@
 @media(max-width:680px){.garbage-day-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.garbage-day-gallery img{height:clamp(170px,42vw,260px)}}
 @media(max-width:420px){.garbage-day-gallery{grid-template-columns:1fr}.garbage-day-gallery img{height:auto;max-height:480px}}
 
-@media(max-width:680px){.design-project-heading{grid-template-columns:1fr;gap:14px}.mountain-gallery{grid-template-columns:1fr}.mountain-gallery-2024 .people-photo,.mountain-gallery-2024 .shirt-photo,.mountain-gallery-2024 .design-closeup,.mountain-gallery-2024 .extra-photo{grid-column:1;grid-row:auto}.mountain-gallery figure,.single-project-image{padding:12px}.project-impact{gap:18px}.project-impact div{min-width:100px}}
+@media(max-width:680px){.design-project-heading{grid-template-columns:1fr;gap:14px}.storming-gallery{grid-template-columns:1fr}.storming-gallery img{height:auto;max-height:520px}.mountain-gallery{grid-template-columns:1fr}.mountain-gallery-2024 .people-photo,.mountain-gallery-2024 .shirt-photo,.mountain-gallery-2024 .design-closeup,.mountain-gallery-2024 .extra-photo{grid-column:1;grid-row:auto}.mountain-gallery figure,.single-project-image{padding:12px}.project-impact{gap:18px}.project-impact div{min-width:100px}}
 </style>
 </head>
 <body>
@@ -115,8 +119,10 @@
 
 <article class="design-project" aria-labelledby="storming-arch-title">
 <div class="design-project-heading"><div><p class="project-kicker">Juniata College · Annual rugby tradition</p><h2 id="storming-arch-title">Storming of the Arch</h2></div><p class="project-description">A commemorative T-shirt design celebrating the annual Storming of the Arch tradition, when Juniata’s men’s and women’s rugby teams come together to defend the Cloister Arch.</p></div>
-<figure class="single-project-image"><img src="/assets/StormingOfTheArch2026.jpg" alt="Commemorative T-shirt design for Juniata College’s annual Storming of the Arch rugby tradition" loading="lazy"><figcaption>Storming of the Arch · Commemorative T-shirt design</figcaption></figure>
-<figure class="single-project-image"><img src="/assets/StormingOfTheArch.png" alt="Storming of the Arch T-shirt being worn" loading="lazy"><figcaption>Storming of the Arch · T-shirt in use</figcaption></figure>
+<div class="storming-gallery">
+<figure><img src="/assets/StormingOfTheArch2026.jpg" alt="Commemorative T-shirt design for Juniata College’s annual Storming of the Arch rugby tradition" loading="lazy"><figcaption>Storming of the Arch · Commemorative T-shirt design</figcaption></figure>
+<figure><img src="/assets/StormingOfTheArch.png" alt="Storming of the Arch T-shirt being worn" loading="lazy"><figcaption>Storming of the Arch · T-shirt in use</figcaption></figure>
+</div>
 <div class="design-project-copy"><p class="project-kicker">Event design · T-shirt graphic</p><p>Created to celebrate a distinctive campus tradition that brings both rugby teams together in a shared event centered around the Cloister Arch.</p></div>
 </article>
 
