@@ -36,6 +36,14 @@
 .project-impact span{display:block;margin-top:4px;color:var(--muted);font-size:.65rem;letter-spacing:.09em;text-transform:uppercase}
 .tiu-image{max-width:760px}
 .storming-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
+.esports-gallery{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:4px;align-items:start}
+.esports-gallery figure{margin:0;min-width:0;background:#f3efeb;padding:8px}
+.esports-gallery .esports-front{grid-column:1;grid-row:1}
+.esports-gallery .esports-back{grid-column:1;grid-row:2}
+.esports-gallery .esports-mockup{grid-column:2;grid-row:1 / span 2;align-self:start}
+.esports-gallery img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain}
+.esports-gallery figcaption{padding:12px 3px 2px;color:var(--muted);font-size:.7rem;letter-spacing:.035em}
+@media(max-width:680px){.esports-gallery{grid-template-columns:1fr}.esports-gallery .esports-front,.esports-gallery .esports-back,.esports-gallery .esports-mockup{grid-column:1;grid-row:auto}.esports-gallery figure{padding:12px}}
 .storming-gallery figure{margin:0;min-width:0;background:#f3efeb;padding:8px}
 .storming-gallery img{display:block;width:100%;height:clamp(260px,34vw,520px);object-fit:contain}
 .storming-gallery figcaption{padding:12px 3px 2px;color:var(--muted);font-size:.7rem;letter-spacing:.035em}
@@ -106,6 +114,16 @@
 <figure class="shirt-photo"><img src="/assets/IMA2.jpg" alt="Second promotional graphic for a Juniata Interactive Media department lunch" loading="lazy"><figcaption>Department lunch · Promotional graphic 02</figcaption></figure>
 </div>
 <div class="design-project-copy"><p class="project-kicker">Graphic design · Student engagement</p><p>Designed to help promote an informal department gathering where students could meet with the Interactive Media advisor, ask questions, and connect with the program community. The paired graphics communicate the event and encourage student participation.</p></div>
+</article>
+
+<article class="design-project" aria-labelledby="esports-recruitment-title">
+<div class="design-project-heading"><div><p class="project-kicker">Juniata College · Student recruitment</p><h2 id="esports-recruitment-title">Juniata Esports · Recruitment Campaign</h2></div><p class="project-description">A two-sided recruitment card designed to introduce prospective students to Juniata Esports through print and digital promotion.</p></div>
+<div class="esports-gallery" aria-label="Juniata Esports recruitment card designs">
+<figure class="esports-front"><img src="/assets/RecruitmentCard.jpg" alt="Front of the Juniata Esports recruitment card" loading="lazy"><figcaption>Recruitment card · Front</figcaption></figure>
+<figure class="esports-back"><img src="/assets/BackofCard.jpg" alt="Back of the Juniata Esports recruitment card with QR code" loading="lazy"><figcaption>Recruitment card · Back</figcaption></figure>
+<figure class="esports-mockup"><img src="/assets/mockup_JCE.png" alt="Mockup presenting the Juniata Esports recruitment card" loading="lazy"><figcaption>Recruitment card · Presentation mockup</figcaption></figure>
+</div>
+<div class="design-project-copy"><p class="project-kicker">Graphic design · Recruitment · Print and digital</p><p>Designed to support Juniata Esports recruitment, the two-sided card combines program branding, team photography, and a QR code to help prospective students learn more. The design was prepared for use in both printed and digital formats.</p></div>
 </article>
 
 <article class="design-project" aria-labelledby="river-rats-title">
