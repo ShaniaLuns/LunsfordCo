@@ -35,3 +35,6 @@
 .will-reveal.is-visible{opacity:1;transform:translateY(0)}
 @media(max-width:560px){.landscape-caption{left:20px;bottom:17px;font-size:.52rem}.landscape-orbit{left:62%}.orbit-two{left:calc(62% - 18px)}}
 @media(prefers-reduced-motion:reduce){.landscape .sun,.landscape .hill-back,.landscape .hill-mid,.landscape .hill-front,.landscape-orbit,.will-reveal,.project-carousel .project-image:after{transition:none!important;transform:none!important;animation:none!important}}
+
+/* Fill the Featured Works teaser card edge-to-edge. */
+.project-carousel .category-teaser img{object-fit:cover}
