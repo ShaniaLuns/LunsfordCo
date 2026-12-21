@@ -36,13 +36,14 @@
 .project-impact span{display:block;margin-top:4px;color:var(--muted);font-size:.65rem;letter-spacing:.09em;text-transform:uppercase}
 .tiu-image{max-width:760px}
 .storming-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;align-items:start}
-.esports-mockup{margin:0 0 14px;background:#f3efeb;padding:10px;max-width:1000px}
-.esports-mockup img{display:block;width:100%;height:auto;max-height:650px;object-fit:contain}
-.esports-mockup figcaption,.esports-card-gallery figcaption{padding:12px 3px 2px;color:var(--muted);font-size:.7rem;letter-spacing:.035em}
-.esports-card-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;max-width:900px}
-.esports-card-gallery figure{margin:0;min-width:0;background:#f3efeb;padding:8px}
-.esports-card-gallery img{display:block;width:100%;height:auto;max-height:560px;object-fit:contain}
-@media(max-width:680px){.esports-card-gallery{grid-template-columns:1fr}}
+.esports-gallery{display:grid;grid-template-columns:1fr 1fr;column-gap:10px;row-gap:4px;align-items:start}
+.esports-gallery figure{margin:0;min-width:0;background:#f3efeb;padding:8px}
+.esports-gallery .esports-front{grid-column:1;grid-row:1}
+.esports-gallery .esports-back{grid-column:1;grid-row:2}
+.esports-gallery .esports-mockup{grid-column:2;grid-row:1 / span 2;align-self:start}
+.esports-gallery img{display:block;width:100%;height:auto;max-height:760px;object-fit:contain}
+.esports-gallery figcaption{padding:12px 3px 2px;color:var(--muted);font-size:.7rem;letter-spacing:.035em}
+@media(max-width:680px){.esports-gallery{grid-template-columns:1fr}.esports-gallery .esports-front,.esports-gallery .esports-back,.esports-gallery .esports-mockup{grid-column:1;grid-row:auto}.esports-gallery figure{padding:12px}}
 .storming-gallery figure{margin:0;min-width:0;background:#f3efeb;padding:8px}
 .storming-gallery img{display:block;width:100%;height:clamp(260px,34vw,520px);object-fit:contain}
 .storming-gallery figcaption{padding:12px 3px 2px;color:var(--muted);font-size:.7rem;letter-spacing:.035em}
@@ -117,10 +118,10 @@
 
 <article class="design-project" aria-labelledby="esports-recruitment-title">
 <div class="design-project-heading"><div><p class="project-kicker">Juniata College · Student recruitment</p><h2 id="esports-recruitment-title">Juniata Esports · Recruitment Campaign</h2></div><p class="project-description">A two-sided recruitment card designed to introduce prospective students to Juniata Esports through print and digital promotion.</p></div>
+<div class="esports-gallery" aria-label="Juniata Esports recruitment card designs">
+<figure class="esports-front"><img src="/assets/RecruitmentCard.jpg" alt="Front of the Juniata Esports recruitment card" loading="lazy"><figcaption>Recruitment card · Front</figcaption></figure>
+<figure class="esports-back"><img src="/assets/BackofCard.jpg" alt="Back of the Juniata Esports recruitment card with QR code" loading="lazy"><figcaption>Recruitment card · Back</figcaption></figure>
 <figure class="esports-mockup"><img src="/assets/mockup_JCE.png" alt="Mockup presenting the Juniata Esports recruitment card" loading="lazy"><figcaption>Recruitment card · Presentation mockup</figcaption></figure>
-<div class="esports-card-gallery" aria-label="Juniata Esports recruitment card designs">
-<figure><img src="/assets/RecruitmentCard.jpg" alt="Front of the Juniata Esports recruitment card" loading="lazy"><figcaption>Recruitment card · Front</figcaption></figure>
-<figure><img src="/assets/BackofCard.jpg" alt="Back of the Juniata Esports recruitment card with QR code" loading="lazy"><figcaption>Recruitment card · Back</figcaption></figure>
 </div>
 <div class="design-project-copy"><p class="project-kicker">Graphic design · Recruitment · Print and digital</p><p>Designed to support Juniata Esports recruitment, the two-sided card combines program branding, team photography, and a QR code to help prospective students learn more. The design was prepared for use in both printed and digital formats.</p></div>
 </article>
