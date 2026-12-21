@@ -38,3 +38,39 @@
 
 /* Fill the Featured Works teaser card edge-to-edge. */
 .project-carousel .category-teaser img{object-fit:cover}
+
+
+/* After Hours ceramics and studio-art page */
+.studio-section{padding-block:clamp(65px,8vw,105px)}
+.studio-section-heading{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:36px}
+.studio-section-heading h2{font:400 clamp(2.5rem,5vw,4rem)/1.08 var(--serif);letter-spacing:-.04em}
+.studio-section-heading h2 em{color:#a66e6d}
+.studio-section-intro{max-width:360px;margin:0 0 5px;color:var(--muted);font-size:.88rem}
+.ceramics-feature{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(30px,6vw,76px);align-items:center}
+.ceramics-feature-image{background:#e8dfd5;min-height:420px;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.ceramics-feature-image img{width:100%;height:100%;max-height:620px;object-fit:contain}
+.ceramics-feature-copy h3{margin:0 0 18px;font:400 clamp(2rem,4vw,3.1rem)/1.1 var(--serif)}
+.ceramics-feature-copy>p:not(.eyebrow){color:#625b55;font-size:.9rem;line-height:1.85}
+.ceramics-details{display:grid;gap:13px;margin-top:28px;padding-top:20px;border-top:1px solid var(--line)}
+.ceramics-details div{display:grid;grid-template-columns:105px 1fr;gap:14px;font-size:.73rem}
+.ceramics-details span{color:#8a7770;text-transform:uppercase;letter-spacing:.1em;font-size:.62rem;font-weight:700}
+.ceramics-details strong{font-weight:500}
+.studio-gallery-section{padding-block:clamp(65px,8vw,105px);background:#f3eeea}
+.studio-section-heading.compact{margin-bottom:30px}
+.studio-ceramics-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.studio-ceramics-grid figure,.studio-painting{margin:0;background:#e8dfd5}
+.studio-ceramics-grid img{width:100%;height:clamp(280px,38vw,500px);object-fit:contain}
+.studio-ceramics-grid figcaption,.studio-painting figcaption{padding:13px 16px;color:var(--muted);font-size:.72rem;letter-spacing:.04em}
+.studio-painting-section{padding-block:clamp(65px,8vw,105px)}
+.studio-painting{max-width:850px;margin-inline:auto}
+.studio-painting img{width:100%;max-height:650px;object-fit:contain}
+@media(max-width:760px){
+ .studio-section-heading{align-items:start;flex-direction:column;gap:12px}
+ .ceramics-feature{grid-template-columns:1fr;gap:28px}
+ .ceramics-feature-image{min-height:300px}
+}
+@media(max-width:560px){
+ .studio-ceramics-grid{grid-template-columns:1fr}
+ .studio-ceramics-grid img{height:auto;max-height:480px}
+ .ceramics-details div{grid-template-columns:85px 1fr}
+}
